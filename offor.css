@@ -1,0 +1,303 @@
+body {
+    background-color: #f9f5f1;
+    margin: 0;
+}
+@font-face {
+    font-family: "halimun";
+    src: url("Halimun_W7jn.ttf");
+}
+
+.first {
+    position: relative;
+    width: 100%;
+    height: 600px;
+}
+.st {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30%;
+    
+
+}
+
+.nd {
+    position: absolute;
+    top: 0;
+    right: 0;
+     width: 30%;
+     z-index: -1;
+}
+
+.rd {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+     width: 30%;
+}
+.th {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+     width: 30%;
+}
+.hi {
+    color: black;
+    position: absolute;
+    left: 28% ;
+    top: 10%;
+    font-family: 'halimun', sans-serif;
+    font-size: 57px;
+    font-weight: lighter;
+}
+.pro {
+    color: #3e3f47;
+    position: absolute;
+    top: 45%;
+    left: 27% ;
+    font-size: 33.7px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 300;
+}
+@media (max-width: 800px) {
+
+    .hi {
+        font-size: 20px;
+        top: 25%;
+        left:25% ;
+        margin-top: 50px
+    }
+   .pro {
+        font-size: 15px;
+        top: 50%;
+        left: 18%;     
+    }
+    br {
+        display: none;
+
+    }
+   p, .design {
+    font-size: 12px;
+     
+   }
+   .design{
+    text-align: center;
+   }
+   .also {
+    text-align: justify;
+   }
+   .skill{
+    padding-top: 0;
+    
+   }
+   .con {
+    display: block !important;
+   }
+   .web {
+    height: 100px !important;
+    width: 100px !important;
+    margin-left: 40% !important;
+    
+   }
+   .get {
+    font-size: 30px !important;
+   }
+   .in {
+    font-size: 15px !important;
+    min-width: 80%;
+   }
+}
+    
+
+   
+
+
+.second, .contain {
+    position: relative;
+    width: 100%;
+    height: 600px;
+
+}
+.five {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 30%;
+}
+.six {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 20%;
+
+}
+.seven {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 20%;
+}
+.eight {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 30%;
+}
+.me {
+    display: flex;
+    justify-content: center;
+}
+.myself {
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    margin-top: 5%;       
+}
+.hello {
+    text-align: center;
+    color: #3e3f47;
+    font-family: 'poppins', sans-serif;
+    font-weight: normal;
+    font-size: 40.3px;
+}
+.bio {
+    text-align: center;
+    font-family: 'poppins', sans-serif;
+    font-weight: normal;
+
+}
+
+.third {
+    position: relative;
+    width: 100%;
+    height: 600px;
+}
+.ninth {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 10%;
+
+}
+
+.neuf {
+     position: absolute;
+    bottom: 0;
+    left: 0;
+     width: 10%;
+      z-index: -1;
+}
+.tenth {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 20%;
+    z-index: -1;
+    
+
+}
+.sk {
+    text-align: center;
+    font-family: 'halimun', sans-serif;
+    color: #243440;
+    font-weight: normal;
+    font-size: 40.7px;
+    
+}
+.skill {
+ padding-top: 1%;
+}
+.web {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin-left: 50%;
+}
+
+    
+
+.con {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 100px;
+    column-gap: 10px;
+    
+    
+}
+.design {
+    font-family: 'poppins', sans-serif;
+    text-transform: uppercase;
+    color: #243440;
+}
+p {
+    font-family: 'poppins', sans-serif;
+    color: #243440;
+}
+.last {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20%;
+     z-index: -1;
+}
+.touch {
+    text-align: center;
+    padding-top: 3%;
+    color: #243440;
+   
+}
+.get {
+    font-family: 'poppins', sans-serif;
+    font-size: 37.7px;
+    text-transform: uppercase;
+    
+}
+.in {
+    text-align: left;
+    max-width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 24.8px;
+
+}
+.link{
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+    
+}
+button {
+    padding: 1rem 3rem;
+    border-radius: 20px;
+    border: 10px;
+    font-size: 1rem;
+    background-color: gray;
+    color: white;
+}
+.foot {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background-color: #c19784;
+    height: 25vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+
+    
+}
+.smedia {
+    display: flex;
+    gap: 50px;
+}
+
+a {
+    color: #737373;
+    text-decoration: none;
+}
+a:hover {
+    color: #f9f5f1;
+}
